@@ -1,2 +1,2 @@
-# flidis
-Flight Deck Interaction Simulator
+# Flight Deck Interaction Simulator (FLIDIS)
+Brief goes here
