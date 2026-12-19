@@ -6,7 +6,9 @@ authors:
   - family-names: Njoku
     given-names: Charles
     orcid: "https://orcid.org/0009-0006-8726-3891"
-    affiliation: "School of Aerospace, Transport and Manufacturing, Cranfield University"
+    email: "charles@haiilab.com"
+    affiliation: "hai+ Lab (www.haiilab.com) / Cranfield University"
+url: "https://www.haiilab.com"
 repository-code: "https://github.com/haiilabs/flidis"
 license: Apache-2.0
 keywords:

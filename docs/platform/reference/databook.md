@@ -8,8 +8,6 @@ This databook explains what FLIDIS records, why each record exists, how the tabl
 
 Read this alongside:
 
-- [spec-language.md](spec-language.md) for the atom/pattern vocabulary.
-- [interpreter.md](interpreter.md) for the transactional execution log.
 - [regulator-task.md](regulator-task.md) for the primary control task and disturbance.
 - [control-metrics.md](control-metrics.md) for the McRuer-aligned metrics.
 - [local-sqlite-operations.md](local-sqlite-operations.md) for running, backing up, and locating the database.

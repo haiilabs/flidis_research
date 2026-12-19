@@ -26,6 +26,7 @@ Built-in security controls (`src/server/security.mjs`):
 
 ## Reporting a Vulnerability
 
-Please report security issues privately to **Charles Njoku**
-(<hello@charlesnjoku.com>) rather than opening a public issue. Include steps to
-reproduce and the affected commit/version.
+Please report security issues privately to **hai+ Lab**
+([www.haiilab.com](https://www.haiilab.com)) via <charles@haiilab.com> rather
+than opening a public issue. Include steps to reproduce and the affected
+commit/version.

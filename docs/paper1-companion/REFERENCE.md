@@ -1,6 +1,6 @@
 # Aggregate reference for independent labs
 
-The thesis reports 19 completed participants. It excluded one with no gaze data. The retained cohort contains 18 participants. These results describe the retained records. They do not set performance targets for a new sample.
+These results describe 144 recorded sessions across 18 participants. They do not set performance targets for a new sample.
 
 ## Capture and computation
 

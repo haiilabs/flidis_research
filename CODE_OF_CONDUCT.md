@@ -10,5 +10,5 @@ engineering community around FLIDIS.
   individuals.
 - Harassment, personal attacks, or exclusionary behaviour are not tolerated.
 
-To report a concern privately, contact Charles Njoku at
-<hello@charlesnjoku.com>.
+To report a concern privately, contact **hai+ Lab**
+([www.haiilab.com](https://www.haiilab.com)) via <charles@haiilab.com>.
