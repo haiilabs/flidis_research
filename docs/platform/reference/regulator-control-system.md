@@ -7,7 +7,7 @@
 ---
 
 **Author:** Charles Njoku · hai+ Lab (<https://www.haiilab.com>) / School of Aerospace, Transport and Manufacturing, Cranfield University
-**ORCID:** <https://orcid.org/0009-0006-8726-3891> · **Correspondence:** <charles@haiilab.com> · **Repository:** <https://github.com/haiilabs/flidis>
+**ORCID:** <https://orcid.org/0009-0006-8726-3891> · **Correspondence:** <charles@haiilab.com> · **Repository:** <https://github.com/haiilabs/flidis_research>
 
 **Cite as:** Njoku, C. (2026). *The FLIDIS Regulator Control System: rate plant, signals, and metrics.* FLIDIS v1.0 platform reference.
 

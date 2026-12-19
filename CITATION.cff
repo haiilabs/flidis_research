@@ -9,7 +9,7 @@ authors:
     email: "charles@haiilab.com"
     affiliation: "hai+ Lab (www.haiilab.com) / Cranfield University"
 url: "https://www.haiilab.com"
-repository-code: "https://github.com/haiilabs/flidis"
+repository-code: "https://github.com/haiilabs/flidis_research"
 license: Apache-2.0
 keywords:
   - human factors
