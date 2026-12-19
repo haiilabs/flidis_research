@@ -26,19 +26,27 @@ Open `http://127.0.0.1:5173` in a Chromium-based browser.
 
 Compensatory manual-control task inspired by McRuer's crossover model (McRuer & Krendel, 1959). Participants use a joystick (or keyboard fallback) to hold pitch and roll at zero on a Primary Flight Display (PFD) against a continuous, unpredictable attitude disturbance.
 
-- **Rate-integrator plant:** Pitch and roll are independent integrators with gains $K_\theta = 15^\circ/\text{s}$ (pitch) and $K_\phi = 20^\circ/\text{s}$ (roll) per unit stick input $u(t) \in [-1, 1]$:
+- **Rate-integrator plant:** Pitch and roll are independent integrators with gains of 15 °/s (pitch) and 20 °/s (roll) per unit stick input in [-1, 1]:
 
-$$\dot{\theta}(t) = K_\theta u_\theta(t) + d_\theta(t), \qquad \dot{\phi}(t) = K_\phi u_\phi(t) + d_\phi(t)$$
+```math
+\dot{\theta}(t) = K_\theta u_\theta(t) + d_\theta(t), \qquad \dot{\phi}(t) = K_\phi u_\phi(t) + d_\phi(t)
+```
 
-$$\mathbf{e}(t) = \bigl[\theta(t) - \theta_{\text{target}},\; \phi(t) - \phi_{\text{target}}\bigr]$$
+```math
+\mathbf{e}(t) = \bigl[\theta(t) - \theta_{\text{target}},\; \phi(t) - \phi_{\text{target}}\bigr]
+```
 
-- **Sum-of-sines disturbance:** Each axis receives a deterministic, seeded sum of $N$ non-harmonic sinusoids with independent random phases $\varphi_i$ and a smooth raised-cosine onset ramp over $t_{\text{onset}} = 4\text{ s}$:
+- **Sum-of-sines disturbance:** Each axis receives a deterministic, seeded sum of N non-harmonic sinusoids with independent random phases and a smooth raised-cosine onset ramp over 4 s:
 
-$$d(t) = E(t)\sum_{i=1}^{N} A \sin(2\pi f_i t + \varphi_i), \qquad A = \frac{\text{RMS}_{\text{target}}}{\sqrt{N/2}}$$
+```math
+d(t) = E(t)\sum_{i=1}^{N} A \sin(2\pi f_i t + \varphi_i), \qquad A = \frac{\text{RMS}_{\text{target}}}{\sqrt{N/2}}
+```
 
-$$E(t) = \tfrac{1}{2}\!\left(1 - \cos\!\left(\frac{\pi t}{t_{\text{onset}}}\right)\right) \quad (0 < t < t_{\text{onset}})$$
+```math
+E(t) = \tfrac{1}{2}\!\left(1 - \cos\!\left(\frac{\pi t}{t_{\text{onset}}}\right)\right) \quad (0 < t < t_{\text{onset}})
+```
 
-- **Two built-in load presets:** `low` ($N = 7$ frequencies from $0.017$ to $0.317\text{ Hz}$, $\text{RMS}_{\text{target}} = 2.0^\circ/\text{s}$) and `high` ($N = 10$ frequencies from $0.017$ to $1.103\text{ Hz}$, $\text{RMS}_{\text{target}} = 4.0^\circ/\text{s}$).
+- **Two built-in load presets:** `low` (7 frequencies from 0.017 to 0.317 Hz, target RMS = 2.0 °/s) and `high` (10 frequencies from 0.017 to 1.103 Hz, target RMS = 4.0 °/s).
 
 ### Secondary Task
 
@@ -56,23 +64,45 @@ Four additional built-in modalities (**Multi-Slider**, **Single-Slider**, **Dire
 
 ### Measures
 
-**Aggregate Measures** — computed over all active running frames, weighted by frame duration $\Delta t_n$ with total running time $T = \sum_n \Delta t_n$:
+**Aggregate Measures** — computed over all active running frames, weighted by frame duration Δt with total running time T = Σ Δt:
 
 - **RMSE** *(tracking error, degrees)* — root mean square of Euclidean pitch/roll error:
-  $$\text{RMSE} = \sqrt{\frac{1}{T}\sum_n \|\mathbf{e}(t_n)\|^2 \Delta t_n}$$
-- **NRMSE** *(normalised tracking error, unitless)* — RMSE scaled by a reference range $e_{\text{norm}}$ (default $90^\circ$):
-  $$\text{NRMSE} = \frac{\text{RMSE}}{e_{\text{norm}}}$$
+
+```math
+\text{RMSE} = \sqrt{\frac{1}{T}\sum_n \|\mathbf{e}(t_n)\|^2 \Delta t_n}
+```
+
+- **NRMSE** *(normalised tracking error, unitless)* — RMSE scaled by a reference range (default 90°):
+
+```math
+\text{NRMSE} = \frac{\text{RMSE}}{e_{\text{norm}}}
+```
+
 - **Stick RMS** *(control effort, unitless)* — root mean square stick deflection:
-  $$u_{\text{RMS}} = \sqrt{\frac{1}{T}\sum_n \|\mathbf{u}(t_n)\|^2 \Delta t_n}$$
 
-**Derived Measures** — computed on read over the steady-state window ($t \ge t_{\text{onset}} + 5\text{ s}$) at the active disturbance frequencies $f_i$:
+```math
+u_{\text{RMS}} = \sqrt{\frac{1}{T}\sum_n \|\mathbf{u}(t_n)\|^2 \Delta t_n}
+```
 
-- **CCF** *(Coherent Control Fraction, $\in [0, 1]$)* — fraction of total stick power located at the disturbance frequencies:
-  $$\text{CCF} = \frac{P_{\text{coherent}}(\mathbf{u})}{P_{\text{total}}(\mathbf{u})}$$
-- **CCF\_corr** *(Corrective Coherent Fraction, $\in [0, 1]$)* — coherent stick power weighted by phase opposition $\psi_i = \tfrac{1}{2}(1 - \cos\Delta\varphi_i)$, distinguishing corrective control from in-phase error driving:
-  $$\text{CCF}_{\text{corr}} = \frac{\sum_i \psi_i P_i(\mathbf{u})}{P_{\text{total}}(\mathbf{u})}$$
-- **DRR** *(Disturbance Rejection Ratio, $\le 1$)* — error power cancelled at the disturbance frequencies relative to an unattended open-loop plant ($1$ = perfect rejection, $0$ = same as no input, $< 0$ = amplified error):
-  $$\text{DRR} = 1 - \frac{P_{\text{error}}}{P_{\text{open-loop}}}$$
+**Derived Measures** — computed on read over the steady-state window (t ≥ onset + 5 s) at the active disturbance frequencies:
+
+- **CCF** *(Coherent Control Fraction, range [0, 1])* — fraction of total stick power located at the disturbance frequencies:
+
+```math
+\text{CCF} = \frac{P_{\text{coherent}}(\mathbf{u})}{P_{\text{total}}(\mathbf{u})}
+```
+
+- **CCF\_corr** *(Corrective Coherent Fraction, range [0, 1])* — coherent stick power weighted by phase opposition, distinguishing corrective control from in-phase error driving:
+
+```math
+\text{CCF}_{\text{corr}} = \frac{\sum_i \psi_i P_i(\mathbf{u})}{P_{\text{total}}(\mathbf{u})}, \qquad \psi_i = \tfrac{1}{2}(1 - \cos\Delta\varphi_i)
+```
+
+- **DRR** *(Disturbance Rejection Ratio, ≤ 1)* — error power cancelled at the disturbance frequencies relative to an unattended open-loop plant (1 = perfect rejection, 0 = same as no input, < 0 = amplified error):
+
+```math
+\text{DRR} = 1 - \frac{P_{\text{error}}}{P_{\text{open-loop}}}
+```
 
 ### Eye Tracking
 
