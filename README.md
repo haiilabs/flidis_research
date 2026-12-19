@@ -8,15 +8,45 @@ Developed by [Charles Njoku](https://www.charlesnjoku.com) at Cranfield Universi
 
 ## Quick Start
 
-**Prerequisite:** Node.js ≥ 22.13 (`.nvmrc` pins Node 24 for built-in `node:sqlite`).
+### Prerequisites
+
+1. **Git** — install from [git-scm.com](https://git-scm.com/) if not already installed.
+2. **Node.js (v22.13 or newer)** — download the LTS release from [nodejs.org](https://nodejs.org/) (`.nvmrc` pins Node 24 for built-in `node:sqlite`). You can check your version in a terminal with:
+
+```bash
+node -v
+```
+
+### Install and Run
+
+Open a terminal (PowerShell, Command Prompt, or Terminal) and run each step in order:
+
+1. **Download the repository and move into its folder:**
+
+```bash
+git clone https://github.com/haiilabs/flidis_research.git
+cd flidis_research
+```
+
+2. **Install dependencies** *(make sure you are inside the `flidis_research` folder)*:
 
 ```bash
 npm ci
-npm run seed:demo   # optional: adds a synthetic 8-trial demo run (DEMO001)
-npm run dev         # starts the local server (:8787) and app (:5173)
 ```
 
-Open `http://127.0.0.1:5173` in a Chromium-based browser.
+3. **(Optional) Add a synthetic 8-trial demo dataset (`DEMO001`)** so you can explore the Results page right away:
+
+```bash
+npm run seed:demo
+```
+
+4. **Start FLIDIS** *(starts both the local database server on port `8787` and the web app on port `5173`)*:
+
+```bash
+npm run dev
+```
+
+5. **Open the app:** Go to `http://127.0.0.1:5173` in a Chromium-based browser (Chrome or Edge). Press `Ctrl + C` in the terminal to stop the server when finished.
 
 ---
 
