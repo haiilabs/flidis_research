@@ -1,0 +1,96 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+.vite/
+
+# test output
+coverage/
+
+# local persistence
+data/
+
+# editor / OS / local agent state
+.claude/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# env
+.env
+.env.*
+!.env.example
+
+# misc
+*.tsbuildinfo
+
+# python report-generation caches
+__pycache__/
+*.pyc
+
+# vendored webgazer mediapipe assets (copied from node_modules by scripts/copy-webgazer-assets.mjs)
+/public/mediapipe/
+
+# temp / office lock files
+~$*
+.~lock.*
+*.tmp
+*.bak
+
+# raw per-participant data export (large local data)
+raw_participant_data_MSc/
+
+# derived analysis measures export (large local data)
+derived_measures_MSc/
+
+# LaTeX build artifacts (aux/bibliography/index/latexmk intermediates)
+*.aux
+*.bbl
+*.blg
+*.out
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.nav
+*.snm
+*.vrb
+*.bcf
+*.run.xml
+*.idx
+*.ind
+*.ilg
+*.acn
+*.acr
+*.alg
+*.glo
+*.gls
+*.xdy
+*.dvi
+
+# compiled PDF outputs and figures under docs
+docs/**/*.pdf
+
+# LaTeX source files under docs
+docs/**/*.tex
+docs/**/*.bib
+docs/**/*.cls
+docs/**/*.sty
+docs/**/*.bst
+
+# participant-level analysis outputs (pseudonymised personal data: demographics,
+# researcher notes, free-text responses). Regenerate locally; never commit.
+analysis_output/
+analysis/derived/
+analysis/reports/
+docs/reports/*.csv

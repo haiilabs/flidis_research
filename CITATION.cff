@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "FLIDIS: Flight Deck Interaction Simulator"
+message: "If you use FLIDIS in your research, please cite this software and the accompanying publication."
+type: software
+authors:
+  - family-names: Njoku
+    given-names: Charles
+    orcid: "https://orcid.org/0009-0006-8726-3891"
+    affiliation: "School of Aerospace, Transport and Manufacturing, Cranfield University"
+repository-code: "https://github.com/haiilabs/flidis"
+license: Apache-2.0
+keywords:
+  - human factors
+  - flight deck
+  - multimodal interaction
+  - manual control
+  - dual-task interference
+  - eye tracking
+  - McRuer crossover model
+version: "1.0.0"
+date-released: "2026-12-18"

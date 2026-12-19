@@ -1,0 +1,281 @@
+{
+  "_provenance": "Generated from the TypeScript source of truth (src/app/utils/flidisPredictor.ts + src/app/spec/patterns catalog). Cognition-stage dimensions are INCLUDED in the score. Inapplicable-axis averaging (ADR 0031): when a resource axis is undefined for either dimension it contributes the AVERAGE of its same/cross coefficients. This now covers BOTH cognition->sensory (Wickens models cognition as amodal, no sensory modality) AND n/a->visual_processing (focal/ambient is a nested sub-channel of the visual modality only, so a non-visual atom has no pole to compare). The matrix is FLIDIS_CONFLICT (FLIDIS-owned same/cross parameterisation, ADR 0030 — not literal Wickens 2008). Drift-guarded on the TS side by src/app/utils/flidisPredictor.fixture.test.ts and on the Python side by docs/reports/test_report_gating.py. Do not hand-edit dims, matrix, or scores: if the fixture test fails after a catalog/predictor change, update this file to the values the test prints (the repo's golden-pinning procedure).",
+  "matrix": {
+    "stage": [
+      0.7,
+      0.2
+    ],
+    "code": [
+      0.7,
+      0.1
+    ],
+    "sensory": [
+      0.9,
+      0.5
+    ],
+    "visual_processing": [
+      0.7,
+      0.2
+    ]
+  },
+  "primary": {
+    "patternId": "physical.joystick.regulator",
+    "inputDims": [
+      [
+        "response",
+        "spatial",
+        "proprioceptive",
+        "n/a"
+      ],
+      [
+        "perception",
+        "spatial",
+        "visual",
+        "focal"
+      ],
+      [
+        "cognition",
+        "spatial",
+        "visual",
+        "n/a"
+      ]
+    ]
+  },
+  "scenarioTypes": [
+    "practice",
+    "experiment",
+    "baseline"
+  ],
+  "modalityOrder": [
+    "physical-keypad",
+    "keypad",
+    "hands-free"
+  ],
+  "modalities": {
+    "physical-keypad": {
+      "label": "Joystick keypad",
+      "patternId": "physical.joystick.keypad",
+      "inputDims": [
+        [
+          "response",
+          "spatial",
+          "proprioceptive",
+          "n/a"
+        ],
+        [
+          "perception",
+          "spatial",
+          "visual",
+          "focal"
+        ],
+        [
+          "cognition",
+          "spatial",
+          "visual",
+          "n/a"
+        ],
+        [
+          "cognition",
+          "verbal",
+          "auditory",
+          "n/a"
+        ]
+      ],
+      "predicted": 2.0875,
+      "feedbackDims": [
+        [
+          "perception",
+          "spatial",
+          "visual",
+          "ambient"
+        ],
+        [
+          "perception",
+          "spatial",
+          "auditory",
+          "n/a"
+        ]
+      ],
+      "predictedInputFeedback": 2.094444444444444
+    },
+    "keypad": {
+      "label": "Touch keypad",
+      "patternId": "touch.keypad",
+      "inputDims": [
+        [
+          "response",
+          "spatial",
+          "tactile",
+          "n/a"
+        ],
+        [
+          "perception",
+          "spatial",
+          "visual",
+          "focal"
+        ],
+        [
+          "cognition",
+          "verbal",
+          "auditory",
+          "n/a"
+        ]
+      ],
+      "predicted": 2.0,
+      "feedbackDims": [
+        [
+          "perception",
+          "spatial",
+          "visual",
+          "ambient"
+        ],
+        [
+          "perception",
+          "spatial",
+          "auditory",
+          "n/a"
+        ]
+      ],
+      "predictedInputFeedback": 2.0433333333333334
+    },
+    "hands-free": {
+      "label": "Voice hands-free",
+      "patternId": "voice.handsfree",
+      "inputDims": [
+        [
+          "response",
+          "verbal",
+          "proprioceptive",
+          "n/a"
+        ],
+        [
+          "cognition",
+          "verbal",
+          "auditory",
+          "n/a"
+        ],
+        [
+          "perception",
+          "verbal",
+          "visual",
+          "focal"
+        ]
+      ],
+      "predicted": 1.6444444444444444,
+      "feedbackDims": [
+        [
+          "perception",
+          "spatial",
+          "visual",
+          "ambient"
+        ],
+        [
+          "perception",
+          "spatial",
+          "auditory",
+          "n/a"
+        ]
+      ],
+      "predictedInputFeedback": 1.8299999999999998,
+      "_provenance": "Voice gains an input perception-verbal-visual-focal dimension (P7, ADR 0032): the operator must foveate the on-screen transcript and READ the recognised value to verify it before saying confirm/reject. Voice-only — touch/physical already foveate their entry surface (P1). Re-froze the voice score 1.6166666666666667 -> 1.6444444444444444 (= 14.8/9). Order joystick (2.0875) > touch (2.0) > voice (1.6444) holds; touch/joystick unchanged."
+    }
+  },
+  "predictionSets": {
+    "set2": {
+      "physical-keypad": 12.666666666666666,
+      "keypad": 5.666666666666667,
+      "hands-free": 7.666666666666667
+    },
+    "set3": {
+      "physical-keypad": {
+        "low": 0.18207638888888886,
+        "high": 0.18207638888888886
+      },
+      "keypad": {
+        "low": 0.12777777777777777,
+        "high": 0.12777777777777777
+      },
+      "hands-free": {
+        "low": 0.25488888888888883,
+        "high": 0.44856790123456775
+      }
+    },
+    "set4": {
+      "tracking": [
+        {
+          "region": "Attitude",
+          "ev": 9
+        },
+        {
+          "region": "Tapes",
+          "ev": 1
+        },
+        {
+          "region": "Callout banner",
+          "ev": 0
+        },
+        {
+          "region": "Control panel",
+          "ev": 0
+        }
+      ],
+      "callout": {
+        "physical-keypad": [
+          {
+            "region": "Attitude",
+            "ev": 9
+          },
+          {
+            "region": "Control panel",
+            "ev": 6
+          },
+          {
+            "region": "Callout banner",
+            "ev": 4
+          },
+          {
+            "region": "Tapes",
+            "ev": 1
+          }
+        ],
+        "keypad": [
+          {
+            "region": "Attitude",
+            "ev": 9
+          },
+          {
+            "region": "Control panel",
+            "ev": 6
+          },
+          {
+            "region": "Callout banner",
+            "ev": 4
+          },
+          {
+            "region": "Tapes",
+            "ev": 1
+          }
+        ],
+        "hands-free": [
+          {
+            "region": "Attitude",
+            "ev": 9
+          },
+          {
+            "region": "Callout banner",
+            "ev": 4
+          },
+          {
+            "region": "Control panel",
+            "ev": 4
+          },
+          {
+            "region": "Tapes",
+            "ev": 1
+          }
+        ]
+      }
+    },
+    "_provenance": "Set 2 = predictProceduralCount, Set 3 = predictTonicOccupancy (ADR 0037); Set 4 = predictAttentionAllocation (ADR 0039), ordinal EV (Expectancy×Value, lowest-ordinal ranks), ties keep table order (voice banner before transcript), D2b (joystick>touch panel dwell) is a cross-layer claim from Set 2 not encoded in EV, observed PDT computed by the change-set-2 lens; golden-pinned, drift-guarded by flidisPredictor.fixture.test.ts. Voice Set 3 corrected by ADR 0038: spoken segments are executions, so N = D+4. Voice Set 3 band is the structural KLM+R composition -- 9.3-16.37s over the study values -- replacing the old 12-24s a-priori recogniser window; manual (touch/joystick) remain degenerate points and are unchanged."
+  }
+}

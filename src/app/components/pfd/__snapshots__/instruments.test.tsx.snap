@@ -1,0 +1,3275 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`AttitudeIndicator > matches a snapshot at a representative climbing-right-bank pose 1`] = `
+<div
+  class="relative flex-1 h-full bg-slate-800 overflow-hidden flex items-center justify-center"
+>
+  <div
+    class="absolute w-[200%] h-[400%] transition-transform duration-75 ease-linear"
+    style="transform: rotate(-20deg) translateY(80px);"
+  >
+    <div
+      class="absolute top-0 w-full h-1/2 bg-[#0072b9]"
+    />
+    <div
+      class="absolute bottom-0 w-full h-1/2 bg-[#8b5a2b]"
+    />
+    <div
+      class="absolute top-1/2 w-full h-1 bg-white transform -translate-y-1/2"
+    />
+    <div
+      class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-full h-full"
+    >
+      <div
+        class="absolute left-1/2 flex items-center justify-between transform -translate-x-1/2 -translate-y-1/2 w-32"
+        style="top: calc(50% + 480px);"
+      >
+        <div
+          class="flex-1 h-1 bg-white flex items-center"
+        >
+          <span
+            class="text-white font-mono text-sm font-bold ml-1 -translate-x-full pr-2"
+          >
+            60
+          </span>
+        </div>
+        <div
+          class="w-8"
+        />
+        <div
+          class="flex-1 h-1 bg-white flex items-center justify-end"
+        >
+          <span
+            class="text-white font-mono text-sm font-bold mr-1 translate-x-full pl-2"
+          >
+            60
+          </span>
+        </div>
+      </div>
+      <div
+        class="absolute left-1/2 flex items-center justify-between transform -translate-x-1/2 -translate-y-1/2 w-12"
+        style="top: calc(50% + 440px);"
+      >
+        <div
+          class="flex-1 h-1 bg-white flex items-center"
+        />
+        <div
+          class="w-8"
+        />
+        <div
+          class="flex-1 h-1 bg-white flex items-center justify-end"
+        />
+      </div>
+      <div
+        class="absolute left-1/2 flex items-center justify-between transform -translate-x-1/2 -translate-y-1/2 w-32"
+        style="top: calc(50% + 400px);"
+      >
+        <div
+          class="flex-1 h-1 bg-white flex items-center"
+        >
+          <span
+            class="text-white font-mono text-sm font-bold ml-1 -translate-x-full pr-2"
+          >
+            50
+          </span>
+        </div>
+        <div
+          class="w-8"
+        />
+        <div
+          class="flex-1 h-1 bg-white flex items-center justify-end"
+        >
+          <span
+            class="text-white font-mono text-sm font-bold mr-1 translate-x-full pl-2"
+          >
+            50
+          </span>
+        </div>
+      </div>
+      <div
+        class="absolute left-1/2 flex items-center justify-between transform -translate-x-1/2 -translate-y-1/2 w-12"
+        style="top: calc(50% + 360px);"
+      >
+        <div
+          class="flex-1 h-1 bg-white flex items-center"
+        />
+        <div
+          class="w-8"
+        />
+        <div
+          class="flex-1 h-1 bg-white flex items-center justify-end"
+        />
+      </div>
+      <div
+        class="absolute left-1/2 flex items-center justify-between transform -translate-x-1/2 -translate-y-1/2 w-32"
+        style="top: calc(50% + 320px);"
+      >
+        <div
+          class="flex-1 h-1 bg-white flex items-center"
+        >
+          <span
+            class="text-white font-mono text-sm font-bold ml-1 -translate-x-full pr-2"
+          >
+            40
+          </span>
+        </div>
+        <div
+          class="w-8"
+        />
+        <div
+          class="flex-1 h-1 bg-white flex items-center justify-end"
+        >
+          <span
+            class="text-white font-mono text-sm font-bold mr-1 translate-x-full pl-2"
+          >
+            40
+          </span>
+        </div>
+      </div>
+      <div
+        class="absolute left-1/2 flex items-center justify-between transform -translate-x-1/2 -translate-y-1/2 w-12"
+        style="top: calc(50% + 280px);"
+      >
+        <div
+          class="flex-1 h-1 bg-white flex items-center"
+        />
+        <div
+          class="w-8"
+        />
+        <div
+          class="flex-1 h-1 bg-white flex items-center justify-end"
+        />
+      </div>
+      <div
+        class="absolute left-1/2 flex items-center justify-between transform -translate-x-1/2 -translate-y-1/2 w-32"
+        style="top: calc(50% + 240px);"
+      >
+        <div
+          class="flex-1 h-1 bg-white flex items-center"
+        >
+          <span
+            class="text-white font-mono text-sm font-bold ml-1 -translate-x-full pr-2"
+          >
+            30
+          </span>
+        </div>
+        <div
+          class="w-8"
+        />
+        <div
+          class="flex-1 h-1 bg-white flex items-center justify-end"
+        >
+          <span
+            class="text-white font-mono text-sm font-bold mr-1 translate-x-full pl-2"
+          >
+            30
+          </span>
+        </div>
+      </div>
+      <div
+        class="absolute left-1/2 flex items-center justify-between transform -translate-x-1/2 -translate-y-1/2 w-12"
+        style="top: calc(50% + 200px);"
+      >
+        <div
+          class="flex-1 h-1 bg-white flex items-center"
+        />
+        <div
+          class="w-8"
+        />
+        <div
+          class="flex-1 h-1 bg-white flex items-center justify-end"
+        />
+      </div>
+      <div
+        class="absolute left-1/2 flex items-center justify-between transform -translate-x-1/2 -translate-y-1/2 w-32"
+        style="top: calc(50% + 160px);"
+      >
+        <div
+          class="flex-1 h-1 bg-white flex items-center"
+        >
+          <span
+            class="text-white font-mono text-sm font-bold ml-1 -translate-x-full pr-2"
+          >
+            20
+          </span>
+        </div>
+        <div
+          class="w-8"
+        />
+        <div
+          class="flex-1 h-1 bg-white flex items-center justify-end"
+        >
+          <span
+            class="text-white font-mono text-sm font-bold mr-1 translate-x-full pl-2"
+          >
+            20
+          </span>
+        </div>
+      </div>
+      <div
+        class="absolute left-1/2 flex items-center justify-between transform -translate-x-1/2 -translate-y-1/2 w-12"
+        style="top: calc(50% + 120px);"
+      >
+        <div
+          class="flex-1 h-1 bg-white flex items-center"
+        />
+        <div
+          class="w-8"
+        />
+        <div
+          class="flex-1 h-1 bg-white flex items-center justify-end"
+        />
+      </div>
+      <div
+        class="absolute left-1/2 flex items-center justify-between transform -translate-x-1/2 -translate-y-1/2 w-32"
+        style="top: calc(50% + 80px);"
+      >
+        <div
+          class="flex-1 h-1 bg-white flex items-center"
+        >
+          <span
+            class="text-white font-mono text-sm font-bold ml-1 -translate-x-full pr-2"
+          >
+            10
+          </span>
+        </div>
+        <div
+          class="w-8"
+        />
+        <div
+          class="flex-1 h-1 bg-white flex items-center justify-end"
+        >
+          <span
+            class="text-white font-mono text-sm font-bold mr-1 translate-x-full pl-2"
+          >
+            10
+          </span>
+        </div>
+      </div>
+      <div
+        class="absolute left-1/2 flex items-center justify-between transform -translate-x-1/2 -translate-y-1/2 w-12"
+        style="top: calc(50% + 40px);"
+      >
+        <div
+          class="flex-1 h-1 bg-white flex items-center"
+        />
+        <div
+          class="w-8"
+        />
+        <div
+          class="flex-1 h-1 bg-white flex items-center justify-end"
+        />
+      </div>
+      <div
+        class="absolute left-1/2 flex items-center justify-between transform -translate-x-1/2 -translate-y-1/2 w-12"
+        style="top: calc(50% - 40px);"
+      >
+        <div
+          class="flex-1 h-1 bg-white flex items-center"
+        />
+        <div
+          class="w-8"
+        />
+        <div
+          class="flex-1 h-1 bg-white flex items-center justify-end"
+        />
+      </div>
+      <div
+        class="absolute left-1/2 flex items-center justify-between transform -translate-x-1/2 -translate-y-1/2 w-32"
+        style="top: calc(50% - 80px);"
+      >
+        <div
+          class="flex-1 h-1 bg-white flex items-center"
+        >
+          <span
+            class="text-white font-mono text-sm font-bold ml-1 -translate-x-full pr-2"
+          >
+            10
+          </span>
+        </div>
+        <div
+          class="w-8"
+        />
+        <div
+          class="flex-1 h-1 bg-white flex items-center justify-end"
+        >
+          <span
+            class="text-white font-mono text-sm font-bold mr-1 translate-x-full pl-2"
+          >
+            10
+          </span>
+        </div>
+      </div>
+      <div
+        class="absolute left-1/2 flex items-center justify-between transform -translate-x-1/2 -translate-y-1/2 w-12"
+        style="top: calc(50% - 120px);"
+      >
+        <div
+          class="flex-1 h-1 bg-white flex items-center"
+        />
+        <div
+          class="w-8"
+        />
+        <div
+          class="flex-1 h-1 bg-white flex items-center justify-end"
+        />
+      </div>
+      <div
+        class="absolute left-1/2 flex items-center justify-between transform -translate-x-1/2 -translate-y-1/2 w-32"
+        style="top: calc(50% - 160px);"
+      >
+        <div
+          class="flex-1 h-1 bg-white flex items-center"
+        >
+          <span
+            class="text-white font-mono text-sm font-bold ml-1 -translate-x-full pr-2"
+          >
+            20
+          </span>
+        </div>
+        <div
+          class="w-8"
+        />
+        <div
+          class="flex-1 h-1 bg-white flex items-center justify-end"
+        >
+          <span
+            class="text-white font-mono text-sm font-bold mr-1 translate-x-full pl-2"
+          >
+            20
+          </span>
+        </div>
+      </div>
+      <div
+        class="absolute left-1/2 flex items-center justify-between transform -translate-x-1/2 -translate-y-1/2 w-12"
+        style="top: calc(50% - 200px);"
+      >
+        <div
+          class="flex-1 h-1 bg-white flex items-center"
+        />
+        <div
+          class="w-8"
+        />
+        <div
+          class="flex-1 h-1 bg-white flex items-center justify-end"
+        />
+      </div>
+      <div
+        class="absolute left-1/2 flex items-center justify-between transform -translate-x-1/2 -translate-y-1/2 w-32"
+        style="top: calc(50% - 240px);"
+      >
+        <div
+          class="flex-1 h-1 bg-white flex items-center"
+        >
+          <span
+            class="text-white font-mono text-sm font-bold ml-1 -translate-x-full pr-2"
+          >
+            30
+          </span>
+        </div>
+        <div
+          class="w-8"
+        />
+        <div
+          class="flex-1 h-1 bg-white flex items-center justify-end"
+        >
+          <span
+            class="text-white font-mono text-sm font-bold mr-1 translate-x-full pl-2"
+          >
+            30
+          </span>
+        </div>
+      </div>
+      <div
+        class="absolute left-1/2 flex items-center justify-between transform -translate-x-1/2 -translate-y-1/2 w-12"
+        style="top: calc(50% - 280px);"
+      >
+        <div
+          class="flex-1 h-1 bg-white flex items-center"
+        />
+        <div
+          class="w-8"
+        />
+        <div
+          class="flex-1 h-1 bg-white flex items-center justify-end"
+        />
+      </div>
+      <div
+        class="absolute left-1/2 flex items-center justify-between transform -translate-x-1/2 -translate-y-1/2 w-32"
+        style="top: calc(50% - 320px);"
+      >
+        <div
+          class="flex-1 h-1 bg-white flex items-center"
+        >
+          <span
+            class="text-white font-mono text-sm font-bold ml-1 -translate-x-full pr-2"
+          >
+            40
+          </span>
+        </div>
+        <div
+          class="w-8"
+        />
+        <div
+          class="flex-1 h-1 bg-white flex items-center justify-end"
+        >
+          <span
+            class="text-white font-mono text-sm font-bold mr-1 translate-x-full pl-2"
+          >
+            40
+          </span>
+        </div>
+      </div>
+      <div
+        class="absolute left-1/2 flex items-center justify-between transform -translate-x-1/2 -translate-y-1/2 w-12"
+        style="top: calc(50% - 360px);"
+      >
+        <div
+          class="flex-1 h-1 bg-white flex items-center"
+        />
+        <div
+          class="w-8"
+        />
+        <div
+          class="flex-1 h-1 bg-white flex items-center justify-end"
+        />
+      </div>
+      <div
+        class="absolute left-1/2 flex items-center justify-between transform -translate-x-1/2 -translate-y-1/2 w-32"
+        style="top: calc(50% - 400px);"
+      >
+        <div
+          class="flex-1 h-1 bg-white flex items-center"
+        >
+          <span
+            class="text-white font-mono text-sm font-bold ml-1 -translate-x-full pr-2"
+          >
+            50
+          </span>
+        </div>
+        <div
+          class="w-8"
+        />
+        <div
+          class="flex-1 h-1 bg-white flex items-center justify-end"
+        >
+          <span
+            class="text-white font-mono text-sm font-bold mr-1 translate-x-full pl-2"
+          >
+            50
+          </span>
+        </div>
+      </div>
+      <div
+        class="absolute left-1/2 flex items-center justify-between transform -translate-x-1/2 -translate-y-1/2 w-12"
+        style="top: calc(50% - 440px);"
+      >
+        <div
+          class="flex-1 h-1 bg-white flex items-center"
+        />
+        <div
+          class="w-8"
+        />
+        <div
+          class="flex-1 h-1 bg-white flex items-center justify-end"
+        />
+      </div>
+      <div
+        class="absolute left-1/2 flex items-center justify-between transform -translate-x-1/2 -translate-y-1/2 w-32"
+        style="top: calc(50% - 480px);"
+      >
+        <div
+          class="flex-1 h-1 bg-white flex items-center"
+        >
+          <span
+            class="text-white font-mono text-sm font-bold ml-1 -translate-x-full pr-2"
+          >
+            60
+          </span>
+        </div>
+        <div
+          class="w-8"
+        />
+        <div
+          class="flex-1 h-1 bg-white flex items-center justify-end"
+        >
+          <span
+            class="text-white font-mono text-sm font-bold mr-1 translate-x-full pl-2"
+          >
+            60
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div
+    class="absolute top-8 w-64 h-64 border-t-4 border-white rounded-full opacity-50"
+    style="clip-path: polygon(0 0, 100% 0, 100% 50%, 0 50%);"
+  />
+  <div
+    class="absolute top-8 w-0 h-0 border-x-8 border-x-transparent border-t-[16px] border-t-white"
+  />
+  <div
+    class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 z-10 flex items-center justify-center"
+  >
+    <div
+      class="w-2 h-2 bg-yellow-400 border border-black transform rotate-45"
+    />
+    <div
+      class="absolute right-full mr-2 w-16 h-2 bg-yellow-400 border border-black border-r-0"
+    />
+    <div
+      class="absolute right-full mr-2 w-4 h-6 bg-yellow-400 border border-black border-t-0 top-0"
+    />
+    <div
+      class="absolute left-full ml-2 w-16 h-2 bg-yellow-400 border border-black border-l-0"
+    />
+    <div
+      class="absolute left-full ml-2 w-4 h-6 bg-yellow-400 border border-black border-t-0 top-0"
+    />
+  </div>
+</div>
+`;
+
+exports[`AttitudeIndicator > matches a snapshot at level flight 1`] = `
+<div
+  class="relative flex-1 h-full bg-slate-800 overflow-hidden flex items-center justify-center"
+>
+  <div
+    class="absolute w-[200%] h-[400%] transition-transform duration-75 ease-linear"
+    style="transform: rotate(0deg) translateY(0px);"
+  >
+    <div
+      class="absolute top-0 w-full h-1/2 bg-[#0072b9]"
+    />
+    <div
+      class="absolute bottom-0 w-full h-1/2 bg-[#8b5a2b]"
+    />
+    <div
+      class="absolute top-1/2 w-full h-1 bg-white transform -translate-y-1/2"
+    />
+    <div
+      class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-full h-full"
+    >
+      <div
+        class="absolute left-1/2 flex items-center justify-between transform -translate-x-1/2 -translate-y-1/2 w-32"
+        style="top: calc(50% + 480px);"
+      >
+        <div
+          class="flex-1 h-1 bg-white flex items-center"
+        >
+          <span
+            class="text-white font-mono text-sm font-bold ml-1 -translate-x-full pr-2"
+          >
+            60
+          </span>
+        </div>
+        <div
+          class="w-8"
+        />
+        <div
+          class="flex-1 h-1 bg-white flex items-center justify-end"
+        >
+          <span
+            class="text-white font-mono text-sm font-bold mr-1 translate-x-full pl-2"
+          >
+            60
+          </span>
+        </div>
+      </div>
+      <div
+        class="absolute left-1/2 flex items-center justify-between transform -translate-x-1/2 -translate-y-1/2 w-12"
+        style="top: calc(50% + 440px);"
+      >
+        <div
+          class="flex-1 h-1 bg-white flex items-center"
+        />
+        <div
+          class="w-8"
+        />
+        <div
+          class="flex-1 h-1 bg-white flex items-center justify-end"
+        />
+      </div>
+      <div
+        class="absolute left-1/2 flex items-center justify-between transform -translate-x-1/2 -translate-y-1/2 w-32"
+        style="top: calc(50% + 400px);"
+      >
+        <div
+          class="flex-1 h-1 bg-white flex items-center"
+        >
+          <span
+            class="text-white font-mono text-sm font-bold ml-1 -translate-x-full pr-2"
+          >
+            50
+          </span>
+        </div>
+        <div
+          class="w-8"
+        />
+        <div
+          class="flex-1 h-1 bg-white flex items-center justify-end"
+        >
+          <span
+            class="text-white font-mono text-sm font-bold mr-1 translate-x-full pl-2"
+          >
+            50
+          </span>
+        </div>
+      </div>
+      <div
+        class="absolute left-1/2 flex items-center justify-between transform -translate-x-1/2 -translate-y-1/2 w-12"
+        style="top: calc(50% + 360px);"
+      >
+        <div
+          class="flex-1 h-1 bg-white flex items-center"
+        />
+        <div
+          class="w-8"
+        />
+        <div
+          class="flex-1 h-1 bg-white flex items-center justify-end"
+        />
+      </div>
+      <div
+        class="absolute left-1/2 flex items-center justify-between transform -translate-x-1/2 -translate-y-1/2 w-32"
+        style="top: calc(50% + 320px);"
+      >
+        <div
+          class="flex-1 h-1 bg-white flex items-center"
+        >
+          <span
+            class="text-white font-mono text-sm font-bold ml-1 -translate-x-full pr-2"
+          >
+            40
+          </span>
+        </div>
+        <div
+          class="w-8"
+        />
+        <div
+          class="flex-1 h-1 bg-white flex items-center justify-end"
+        >
+          <span
+            class="text-white font-mono text-sm font-bold mr-1 translate-x-full pl-2"
+          >
+            40
+          </span>
+        </div>
+      </div>
+      <div
+        class="absolute left-1/2 flex items-center justify-between transform -translate-x-1/2 -translate-y-1/2 w-12"
+        style="top: calc(50% + 280px);"
+      >
+        <div
+          class="flex-1 h-1 bg-white flex items-center"
+        />
+        <div
+          class="w-8"
+        />
+        <div
+          class="flex-1 h-1 bg-white flex items-center justify-end"
+        />
+      </div>
+      <div
+        class="absolute left-1/2 flex items-center justify-between transform -translate-x-1/2 -translate-y-1/2 w-32"
+        style="top: calc(50% + 240px);"
+      >
+        <div
+          class="flex-1 h-1 bg-white flex items-center"
+        >
+          <span
+            class="text-white font-mono text-sm font-bold ml-1 -translate-x-full pr-2"
+          >
+            30
+          </span>
+        </div>
+        <div
+          class="w-8"
+        />
+        <div
+          class="flex-1 h-1 bg-white flex items-center justify-end"
+        >
+          <span
+            class="text-white font-mono text-sm font-bold mr-1 translate-x-full pl-2"
+          >
+            30
+          </span>
+        </div>
+      </div>
+      <div
+        class="absolute left-1/2 flex items-center justify-between transform -translate-x-1/2 -translate-y-1/2 w-12"
+        style="top: calc(50% + 200px);"
+      >
+        <div
+          class="flex-1 h-1 bg-white flex items-center"
+        />
+        <div
+          class="w-8"
+        />
+        <div
+          class="flex-1 h-1 bg-white flex items-center justify-end"
+        />
+      </div>
+      <div
+        class="absolute left-1/2 flex items-center justify-between transform -translate-x-1/2 -translate-y-1/2 w-32"
+        style="top: calc(50% + 160px);"
+      >
+        <div
+          class="flex-1 h-1 bg-white flex items-center"
+        >
+          <span
+            class="text-white font-mono text-sm font-bold ml-1 -translate-x-full pr-2"
+          >
+            20
+          </span>
+        </div>
+        <div
+          class="w-8"
+        />
+        <div
+          class="flex-1 h-1 bg-white flex items-center justify-end"
+        >
+          <span
+            class="text-white font-mono text-sm font-bold mr-1 translate-x-full pl-2"
+          >
+            20
+          </span>
+        </div>
+      </div>
+      <div
+        class="absolute left-1/2 flex items-center justify-between transform -translate-x-1/2 -translate-y-1/2 w-12"
+        style="top: calc(50% + 120px);"
+      >
+        <div
+          class="flex-1 h-1 bg-white flex items-center"
+        />
+        <div
+          class="w-8"
+        />
+        <div
+          class="flex-1 h-1 bg-white flex items-center justify-end"
+        />
+      </div>
+      <div
+        class="absolute left-1/2 flex items-center justify-between transform -translate-x-1/2 -translate-y-1/2 w-32"
+        style="top: calc(50% + 80px);"
+      >
+        <div
+          class="flex-1 h-1 bg-white flex items-center"
+        >
+          <span
+            class="text-white font-mono text-sm font-bold ml-1 -translate-x-full pr-2"
+          >
+            10
+          </span>
+        </div>
+        <div
+          class="w-8"
+        />
+        <div
+          class="flex-1 h-1 bg-white flex items-center justify-end"
+        >
+          <span
+            class="text-white font-mono text-sm font-bold mr-1 translate-x-full pl-2"
+          >
+            10
+          </span>
+        </div>
+      </div>
+      <div
+        class="absolute left-1/2 flex items-center justify-between transform -translate-x-1/2 -translate-y-1/2 w-12"
+        style="top: calc(50% + 40px);"
+      >
+        <div
+          class="flex-1 h-1 bg-white flex items-center"
+        />
+        <div
+          class="w-8"
+        />
+        <div
+          class="flex-1 h-1 bg-white flex items-center justify-end"
+        />
+      </div>
+      <div
+        class="absolute left-1/2 flex items-center justify-between transform -translate-x-1/2 -translate-y-1/2 w-12"
+        style="top: calc(50% - 40px);"
+      >
+        <div
+          class="flex-1 h-1 bg-white flex items-center"
+        />
+        <div
+          class="w-8"
+        />
+        <div
+          class="flex-1 h-1 bg-white flex items-center justify-end"
+        />
+      </div>
+      <div
+        class="absolute left-1/2 flex items-center justify-between transform -translate-x-1/2 -translate-y-1/2 w-32"
+        style="top: calc(50% - 80px);"
+      >
+        <div
+          class="flex-1 h-1 bg-white flex items-center"
+        >
+          <span
+            class="text-white font-mono text-sm font-bold ml-1 -translate-x-full pr-2"
+          >
+            10
+          </span>
+        </div>
+        <div
+          class="w-8"
+        />
+        <div
+          class="flex-1 h-1 bg-white flex items-center justify-end"
+        >
+          <span
+            class="text-white font-mono text-sm font-bold mr-1 translate-x-full pl-2"
+          >
+            10
+          </span>
+        </div>
+      </div>
+      <div
+        class="absolute left-1/2 flex items-center justify-between transform -translate-x-1/2 -translate-y-1/2 w-12"
+        style="top: calc(50% - 120px);"
+      >
+        <div
+          class="flex-1 h-1 bg-white flex items-center"
+        />
+        <div
+          class="w-8"
+        />
+        <div
+          class="flex-1 h-1 bg-white flex items-center justify-end"
+        />
+      </div>
+      <div
+        class="absolute left-1/2 flex items-center justify-between transform -translate-x-1/2 -translate-y-1/2 w-32"
+        style="top: calc(50% - 160px);"
+      >
+        <div
+          class="flex-1 h-1 bg-white flex items-center"
+        >
+          <span
+            class="text-white font-mono text-sm font-bold ml-1 -translate-x-full pr-2"
+          >
+            20
+          </span>
+        </div>
+        <div
+          class="w-8"
+        />
+        <div
+          class="flex-1 h-1 bg-white flex items-center justify-end"
+        >
+          <span
+            class="text-white font-mono text-sm font-bold mr-1 translate-x-full pl-2"
+          >
+            20
+          </span>
+        </div>
+      </div>
+      <div
+        class="absolute left-1/2 flex items-center justify-between transform -translate-x-1/2 -translate-y-1/2 w-12"
+        style="top: calc(50% - 200px);"
+      >
+        <div
+          class="flex-1 h-1 bg-white flex items-center"
+        />
+        <div
+          class="w-8"
+        />
+        <div
+          class="flex-1 h-1 bg-white flex items-center justify-end"
+        />
+      </div>
+      <div
+        class="absolute left-1/2 flex items-center justify-between transform -translate-x-1/2 -translate-y-1/2 w-32"
+        style="top: calc(50% - 240px);"
+      >
+        <div
+          class="flex-1 h-1 bg-white flex items-center"
+        >
+          <span
+            class="text-white font-mono text-sm font-bold ml-1 -translate-x-full pr-2"
+          >
+            30
+          </span>
+        </div>
+        <div
+          class="w-8"
+        />
+        <div
+          class="flex-1 h-1 bg-white flex items-center justify-end"
+        >
+          <span
+            class="text-white font-mono text-sm font-bold mr-1 translate-x-full pl-2"
+          >
+            30
+          </span>
+        </div>
+      </div>
+      <div
+        class="absolute left-1/2 flex items-center justify-between transform -translate-x-1/2 -translate-y-1/2 w-12"
+        style="top: calc(50% - 280px);"
+      >
+        <div
+          class="flex-1 h-1 bg-white flex items-center"
+        />
+        <div
+          class="w-8"
+        />
+        <div
+          class="flex-1 h-1 bg-white flex items-center justify-end"
+        />
+      </div>
+      <div
+        class="absolute left-1/2 flex items-center justify-between transform -translate-x-1/2 -translate-y-1/2 w-32"
+        style="top: calc(50% - 320px);"
+      >
+        <div
+          class="flex-1 h-1 bg-white flex items-center"
+        >
+          <span
+            class="text-white font-mono text-sm font-bold ml-1 -translate-x-full pr-2"
+          >
+            40
+          </span>
+        </div>
+        <div
+          class="w-8"
+        />
+        <div
+          class="flex-1 h-1 bg-white flex items-center justify-end"
+        >
+          <span
+            class="text-white font-mono text-sm font-bold mr-1 translate-x-full pl-2"
+          >
+            40
+          </span>
+        </div>
+      </div>
+      <div
+        class="absolute left-1/2 flex items-center justify-between transform -translate-x-1/2 -translate-y-1/2 w-12"
+        style="top: calc(50% - 360px);"
+      >
+        <div
+          class="flex-1 h-1 bg-white flex items-center"
+        />
+        <div
+          class="w-8"
+        />
+        <div
+          class="flex-1 h-1 bg-white flex items-center justify-end"
+        />
+      </div>
+      <div
+        class="absolute left-1/2 flex items-center justify-between transform -translate-x-1/2 -translate-y-1/2 w-32"
+        style="top: calc(50% - 400px);"
+      >
+        <div
+          class="flex-1 h-1 bg-white flex items-center"
+        >
+          <span
+            class="text-white font-mono text-sm font-bold ml-1 -translate-x-full pr-2"
+          >
+            50
+          </span>
+        </div>
+        <div
+          class="w-8"
+        />
+        <div
+          class="flex-1 h-1 bg-white flex items-center justify-end"
+        >
+          <span
+            class="text-white font-mono text-sm font-bold mr-1 translate-x-full pl-2"
+          >
+            50
+          </span>
+        </div>
+      </div>
+      <div
+        class="absolute left-1/2 flex items-center justify-between transform -translate-x-1/2 -translate-y-1/2 w-12"
+        style="top: calc(50% - 440px);"
+      >
+        <div
+          class="flex-1 h-1 bg-white flex items-center"
+        />
+        <div
+          class="w-8"
+        />
+        <div
+          class="flex-1 h-1 bg-white flex items-center justify-end"
+        />
+      </div>
+      <div
+        class="absolute left-1/2 flex items-center justify-between transform -translate-x-1/2 -translate-y-1/2 w-32"
+        style="top: calc(50% - 480px);"
+      >
+        <div
+          class="flex-1 h-1 bg-white flex items-center"
+        >
+          <span
+            class="text-white font-mono text-sm font-bold ml-1 -translate-x-full pr-2"
+          >
+            60
+          </span>
+        </div>
+        <div
+          class="w-8"
+        />
+        <div
+          class="flex-1 h-1 bg-white flex items-center justify-end"
+        >
+          <span
+            class="text-white font-mono text-sm font-bold mr-1 translate-x-full pl-2"
+          >
+            60
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div
+    class="absolute top-8 w-64 h-64 border-t-4 border-white rounded-full opacity-50"
+    style="clip-path: polygon(0 0, 100% 0, 100% 50%, 0 50%);"
+  />
+  <div
+    class="absolute top-8 w-0 h-0 border-x-8 border-x-transparent border-t-[16px] border-t-white"
+  />
+  <div
+    class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 z-10 flex items-center justify-center"
+  >
+    <div
+      class="w-2 h-2 bg-yellow-400 border border-black transform rotate-45"
+    />
+    <div
+      class="absolute right-full mr-2 w-16 h-2 bg-yellow-400 border border-black border-r-0"
+    />
+    <div
+      class="absolute right-full mr-2 w-4 h-6 bg-yellow-400 border border-black border-t-0 top-0"
+    />
+    <div
+      class="absolute left-full ml-2 w-16 h-2 bg-yellow-400 border border-black border-l-0"
+    />
+    <div
+      class="absolute left-full ml-2 w-4 h-6 bg-yellow-400 border border-black border-t-0 top-0"
+    />
+  </div>
+</div>
+`;
+
+exports[`HeadingIndicator > matches a snapshot heading east with a staged turn target 1`] = `
+<div
+  class="h-16 w-full bg-fds-inst/90 border-t border-fds-inst-edge relative flex items-center overflow-hidden"
+>
+  <div
+    class="absolute left-1/2 h-full"
+    style="transform: translateX(0px);"
+  >
+    <div
+      class="absolute h-full flex flex-col items-center"
+      style="left: -220px; transform: translateX(-50%);"
+    >
+      <div
+        class="bg-white w-0.5 h-1.5"
+      />
+    </div>
+    <div
+      class="absolute h-full flex flex-col items-center"
+      style="left: -200px; transform: translateX(-50%);"
+    >
+      <div
+        class="bg-white w-0.5 h-3"
+      />
+      <div
+        class="text-fds-text font-mono text-sm mt-1 font-bold"
+      >
+        04
+      </div>
+    </div>
+    <div
+      class="absolute h-full flex flex-col items-center"
+      style="left: -180px; transform: translateX(-50%);"
+    >
+      <div
+        class="bg-white w-0.5 h-1.5"
+      />
+    </div>
+    <div
+      class="absolute h-full flex flex-col items-center"
+      style="left: -160px; transform: translateX(-50%);"
+    >
+      <div
+        class="bg-white w-0.5 h-3"
+      />
+      <div
+        class="text-fds-text font-mono text-sm mt-1 font-bold"
+      >
+        05
+      </div>
+    </div>
+    <div
+      class="absolute h-full flex flex-col items-center"
+      style="left: -140px; transform: translateX(-50%);"
+    >
+      <div
+        class="bg-white w-0.5 h-1.5"
+      />
+    </div>
+    <div
+      class="absolute h-full flex flex-col items-center"
+      style="left: -120px; transform: translateX(-50%);"
+    >
+      <div
+        class="bg-white w-0.5 h-3"
+      />
+      <div
+        class="text-fds-text font-mono text-sm mt-1 font-bold"
+      >
+        06
+      </div>
+    </div>
+    <div
+      class="absolute h-full flex flex-col items-center"
+      style="left: -100px; transform: translateX(-50%);"
+    >
+      <div
+        class="bg-white w-0.5 h-1.5"
+      />
+    </div>
+    <div
+      class="absolute h-full flex flex-col items-center"
+      style="left: -80px; transform: translateX(-50%);"
+    >
+      <div
+        class="bg-white w-0.5 h-3"
+      />
+      <div
+        class="text-fds-text font-mono text-sm mt-1 font-bold"
+      >
+        07
+      </div>
+    </div>
+    <div
+      class="absolute h-full flex flex-col items-center"
+      style="left: -60px; transform: translateX(-50%);"
+    >
+      <div
+        class="bg-white w-0.5 h-1.5"
+      />
+    </div>
+    <div
+      class="absolute h-full flex flex-col items-center"
+      style="left: -40px; transform: translateX(-50%);"
+    >
+      <div
+        class="bg-white w-0.5 h-3"
+      />
+      <div
+        class="text-fds-text font-mono text-sm mt-1 font-bold"
+      >
+        08
+      </div>
+    </div>
+    <div
+      class="absolute h-full flex flex-col items-center"
+      style="left: -20px; transform: translateX(-50%);"
+    >
+      <div
+        class="bg-white w-0.5 h-1.5"
+      />
+    </div>
+    <div
+      class="absolute h-full flex flex-col items-center"
+      style="left: 0px; transform: translateX(-50%);"
+    >
+      <div
+        class="bg-white w-0.5 h-3"
+      />
+      <div
+        class="text-fds-text font-mono text-sm mt-1 font-bold"
+      >
+        E
+      </div>
+    </div>
+    <div
+      class="absolute h-full flex flex-col items-center"
+      style="left: 20px; transform: translateX(-50%);"
+    >
+      <div
+        class="bg-white w-0.5 h-1.5"
+      />
+    </div>
+    <div
+      class="absolute h-full flex flex-col items-center"
+      style="left: 40px; transform: translateX(-50%);"
+    >
+      <div
+        class="bg-white w-0.5 h-3"
+      />
+      <div
+        class="text-fds-text font-mono text-sm mt-1 font-bold"
+      >
+        10
+      </div>
+    </div>
+    <div
+      class="absolute h-full flex flex-col items-center"
+      style="left: 60px; transform: translateX(-50%);"
+    >
+      <div
+        class="bg-white w-0.5 h-1.5"
+      />
+    </div>
+    <div
+      class="absolute h-full flex flex-col items-center"
+      style="left: 80px; transform: translateX(-50%);"
+    >
+      <div
+        class="bg-white w-0.5 h-3"
+      />
+      <div
+        class="text-fds-text font-mono text-sm mt-1 font-bold"
+      >
+        11
+      </div>
+    </div>
+    <div
+      class="absolute h-full flex flex-col items-center"
+      style="left: 100px; transform: translateX(-50%);"
+    >
+      <div
+        class="bg-white w-0.5 h-1.5"
+      />
+    </div>
+    <div
+      class="absolute h-full flex flex-col items-center"
+      style="left: 120px; transform: translateX(-50%);"
+    >
+      <div
+        class="bg-white w-0.5 h-3"
+      />
+      <div
+        class="text-fds-text font-mono text-sm mt-1 font-bold"
+      >
+        12
+      </div>
+    </div>
+    <div
+      class="absolute h-full flex flex-col items-center"
+      style="left: 140px; transform: translateX(-50%);"
+    >
+      <div
+        class="bg-white w-0.5 h-1.5"
+      />
+    </div>
+    <div
+      class="absolute h-full flex flex-col items-center"
+      style="left: 160px; transform: translateX(-50%);"
+    >
+      <div
+        class="bg-white w-0.5 h-3"
+      />
+      <div
+        class="text-fds-text font-mono text-sm mt-1 font-bold"
+      >
+        13
+      </div>
+    </div>
+    <div
+      class="absolute h-full flex flex-col items-center"
+      style="left: 180px; transform: translateX(-50%);"
+    >
+      <div
+        class="bg-white w-0.5 h-1.5"
+      />
+    </div>
+    <div
+      class="absolute h-full flex flex-col items-center"
+      style="left: 200px; transform: translateX(-50%);"
+    >
+      <div
+        class="bg-white w-0.5 h-3"
+      />
+      <div
+        class="text-fds-text font-mono text-sm mt-1 font-bold"
+      >
+        14
+      </div>
+    </div>
+    <div
+      class="absolute h-full flex flex-col items-center"
+      style="left: 220px; transform: translateX(-50%);"
+    >
+      <div
+        class="bg-white w-0.5 h-1.5"
+      />
+    </div>
+    <div
+      class="absolute h-full flex flex-col items-center pointer-events-none z-[5]"
+      style="left: 120px; transform: translateX(-50%);"
+    >
+      <div
+        class="w-[2px] h-full bg-fds-staged shadow-fds-staged-glow"
+      />
+    </div>
+  </div>
+  <div
+    class="absolute top-0 left-1/2 transform -translate-x-1/2 z-10"
+  >
+    <div
+      class="bg-fds-surface border px-3 py-0.5 flex flex-col items-center shadow-lg transition-colors duration-300 relative border-fds-accent"
+    >
+      <span
+        class="font-mono text-lg font-bold leading-none transition-colors duration-300 text-fds-accent"
+      >
+        090
+      </span>
+      <div
+        class="w-0 h-0 border-x-4 border-x-transparent border-t-[6px] mt-0.5 transition-colors duration-300 border-t-fds-accent"
+      />
+    </div>
+  </div>
+</div>
+`;
+
+exports[`HeadingIndicator > matches a snapshot heading north 1`] = `
+<div
+  class="h-16 w-full bg-fds-inst/90 border-t border-fds-inst-edge relative flex items-center overflow-hidden"
+>
+  <div
+    class="absolute left-1/2 h-full"
+    style="transform: translateX(0px);"
+  >
+    <div
+      class="absolute h-full flex flex-col items-center"
+      style="left: -220px; transform: translateX(-50%);"
+    >
+      <div
+        class="bg-white w-0.5 h-1.5"
+      />
+    </div>
+    <div
+      class="absolute h-full flex flex-col items-center"
+      style="left: -200px; transform: translateX(-50%);"
+    >
+      <div
+        class="bg-white w-0.5 h-3"
+      />
+      <div
+        class="text-fds-text font-mono text-sm mt-1 font-bold"
+      >
+        31
+      </div>
+    </div>
+    <div
+      class="absolute h-full flex flex-col items-center"
+      style="left: -180px; transform: translateX(-50%);"
+    >
+      <div
+        class="bg-white w-0.5 h-1.5"
+      />
+    </div>
+    <div
+      class="absolute h-full flex flex-col items-center"
+      style="left: -160px; transform: translateX(-50%);"
+    >
+      <div
+        class="bg-white w-0.5 h-3"
+      />
+      <div
+        class="text-fds-text font-mono text-sm mt-1 font-bold"
+      >
+        32
+      </div>
+    </div>
+    <div
+      class="absolute h-full flex flex-col items-center"
+      style="left: -140px; transform: translateX(-50%);"
+    >
+      <div
+        class="bg-white w-0.5 h-1.5"
+      />
+    </div>
+    <div
+      class="absolute h-full flex flex-col items-center"
+      style="left: -120px; transform: translateX(-50%);"
+    >
+      <div
+        class="bg-white w-0.5 h-3"
+      />
+      <div
+        class="text-fds-text font-mono text-sm mt-1 font-bold"
+      >
+        33
+      </div>
+    </div>
+    <div
+      class="absolute h-full flex flex-col items-center"
+      style="left: -100px; transform: translateX(-50%);"
+    >
+      <div
+        class="bg-white w-0.5 h-1.5"
+      />
+    </div>
+    <div
+      class="absolute h-full flex flex-col items-center"
+      style="left: -80px; transform: translateX(-50%);"
+    >
+      <div
+        class="bg-white w-0.5 h-3"
+      />
+      <div
+        class="text-fds-text font-mono text-sm mt-1 font-bold"
+      >
+        34
+      </div>
+    </div>
+    <div
+      class="absolute h-full flex flex-col items-center"
+      style="left: -60px; transform: translateX(-50%);"
+    >
+      <div
+        class="bg-white w-0.5 h-1.5"
+      />
+    </div>
+    <div
+      class="absolute h-full flex flex-col items-center"
+      style="left: -40px; transform: translateX(-50%);"
+    >
+      <div
+        class="bg-white w-0.5 h-3"
+      />
+      <div
+        class="text-fds-text font-mono text-sm mt-1 font-bold"
+      >
+        35
+      </div>
+    </div>
+    <div
+      class="absolute h-full flex flex-col items-center"
+      style="left: -20px; transform: translateX(-50%);"
+    >
+      <div
+        class="bg-white w-0.5 h-1.5"
+      />
+    </div>
+    <div
+      class="absolute h-full flex flex-col items-center"
+      style="left: 0px; transform: translateX(-50%);"
+    >
+      <div
+        class="bg-white w-0.5 h-3"
+      />
+      <div
+        class="text-fds-text font-mono text-sm mt-1 font-bold"
+      >
+        N
+      </div>
+    </div>
+    <div
+      class="absolute h-full flex flex-col items-center"
+      style="left: 20px; transform: translateX(-50%);"
+    >
+      <div
+        class="bg-white w-0.5 h-1.5"
+      />
+    </div>
+    <div
+      class="absolute h-full flex flex-col items-center"
+      style="left: 40px; transform: translateX(-50%);"
+    >
+      <div
+        class="bg-white w-0.5 h-3"
+      />
+      <div
+        class="text-fds-text font-mono text-sm mt-1 font-bold"
+      >
+        01
+      </div>
+    </div>
+    <div
+      class="absolute h-full flex flex-col items-center"
+      style="left: 60px; transform: translateX(-50%);"
+    >
+      <div
+        class="bg-white w-0.5 h-1.5"
+      />
+    </div>
+    <div
+      class="absolute h-full flex flex-col items-center"
+      style="left: 80px; transform: translateX(-50%);"
+    >
+      <div
+        class="bg-white w-0.5 h-3"
+      />
+      <div
+        class="text-fds-text font-mono text-sm mt-1 font-bold"
+      >
+        02
+      </div>
+    </div>
+    <div
+      class="absolute h-full flex flex-col items-center"
+      style="left: 100px; transform: translateX(-50%);"
+    >
+      <div
+        class="bg-white w-0.5 h-1.5"
+      />
+    </div>
+    <div
+      class="absolute h-full flex flex-col items-center"
+      style="left: 120px; transform: translateX(-50%);"
+    >
+      <div
+        class="bg-white w-0.5 h-3"
+      />
+      <div
+        class="text-fds-text font-mono text-sm mt-1 font-bold"
+      >
+        03
+      </div>
+    </div>
+    <div
+      class="absolute h-full flex flex-col items-center"
+      style="left: 140px; transform: translateX(-50%);"
+    >
+      <div
+        class="bg-white w-0.5 h-1.5"
+      />
+    </div>
+    <div
+      class="absolute h-full flex flex-col items-center"
+      style="left: 160px; transform: translateX(-50%);"
+    >
+      <div
+        class="bg-white w-0.5 h-3"
+      />
+      <div
+        class="text-fds-text font-mono text-sm mt-1 font-bold"
+      >
+        04
+      </div>
+    </div>
+    <div
+      class="absolute h-full flex flex-col items-center"
+      style="left: 180px; transform: translateX(-50%);"
+    >
+      <div
+        class="bg-white w-0.5 h-1.5"
+      />
+    </div>
+    <div
+      class="absolute h-full flex flex-col items-center"
+      style="left: 200px; transform: translateX(-50%);"
+    >
+      <div
+        class="bg-white w-0.5 h-3"
+      />
+      <div
+        class="text-fds-text font-mono text-sm mt-1 font-bold"
+      >
+        05
+      </div>
+    </div>
+    <div
+      class="absolute h-full flex flex-col items-center"
+      style="left: 220px; transform: translateX(-50%);"
+    >
+      <div
+        class="bg-white w-0.5 h-1.5"
+      />
+    </div>
+  </div>
+  <div
+    class="absolute top-0 left-1/2 transform -translate-x-1/2 z-10"
+  >
+    <div
+      class="bg-fds-surface border px-3 py-0.5 flex flex-col items-center shadow-lg transition-colors duration-300 relative border-fds-text"
+    >
+      <span
+        class="font-mono text-lg font-bold leading-none transition-colors duration-300 text-fds-text"
+      >
+        000
+      </span>
+      <div
+        class="w-0 h-0 border-x-4 border-x-transparent border-t-[6px] mt-0.5 transition-colors duration-300 border-t-white"
+      />
+    </div>
+  </div>
+</div>
+`;
+
+exports[`VSITape > matches a snapshot at a 1500 ft/min climb 1`] = `
+<div
+  class="relative h-full w-12 bg-fds-inst/80 overflow-hidden border-l border-fds-inst-edge flex flex-col"
+>
+  <div
+    class="absolute top-0 w-full text-center text-fds-accent font-bold z-20 bg-fds-inst/90 text-xs py-1 border-b border-fds-inst-border"
+  >
+    VS
+  </div>
+  <div
+    class="absolute top-0 left-0 w-full h-full pt-8 pb-4"
+  >
+    <div
+      class="relative w-full h-full flex flex-col items-start justify-center"
+    >
+      <div
+        class="absolute w-full flex items-center"
+        style="top: 0%; transform: translateY(-50%);"
+      >
+        <div
+          class="bg-white h-0.5 w-3"
+        />
+        <div
+          class="text-fds-text font-mono text-xs ml-1 font-bold"
+        >
+          3
+        </div>
+      </div>
+      <div
+        class="absolute w-full flex items-center"
+        style="top: 16.66666666666667%; transform: translateY(-50%);"
+      >
+        <div
+          class="bg-white h-0.5 w-3"
+        />
+        <div
+          class="text-fds-text font-mono text-xs ml-1 font-bold"
+        >
+          2
+        </div>
+      </div>
+      <div
+        class="absolute w-full flex items-center"
+        style="top: 33.333333333333336%; transform: translateY(-50%);"
+      >
+        <div
+          class="bg-white h-0.5 w-3"
+        />
+        <div
+          class="text-fds-text font-mono text-xs ml-1 font-bold"
+        >
+          1
+        </div>
+      </div>
+      <div
+        class="absolute w-full flex items-center"
+        style="top: 41.66666666666667%; transform: translateY(-50%);"
+      >
+        <div
+          class="bg-white h-0.5 w-1.5"
+        />
+      </div>
+      <div
+        class="absolute w-full flex items-center"
+        style="top: 50%; transform: translateY(-50%);"
+      >
+        <div
+          class="bg-white h-0.5 w-3"
+        />
+        <div
+          class="text-fds-text font-mono text-xs ml-1 font-bold"
+        >
+          0
+        </div>
+      </div>
+      <div
+        class="absolute w-full flex items-center"
+        style="top: 58.33333333333333%; transform: translateY(-50%);"
+      >
+        <div
+          class="bg-white h-0.5 w-1.5"
+        />
+      </div>
+      <div
+        class="absolute w-full flex items-center"
+        style="top: 66.66666666666666%; transform: translateY(-50%);"
+      >
+        <div
+          class="bg-white h-0.5 w-3"
+        />
+        <div
+          class="text-fds-text font-mono text-xs ml-1 font-bold"
+        >
+          1
+        </div>
+      </div>
+      <div
+        class="absolute w-full flex items-center"
+        style="top: 83.33333333333333%; transform: translateY(-50%);"
+      >
+        <div
+          class="bg-white h-0.5 w-3"
+        />
+        <div
+          class="text-fds-text font-mono text-xs ml-1 font-bold"
+        >
+          2
+        </div>
+      </div>
+      <div
+        class="absolute w-full flex items-center"
+        style="top: 100%; transform: translateY(-50%);"
+      >
+        <div
+          class="bg-white h-0.5 w-3"
+        />
+        <div
+          class="text-fds-text font-mono text-xs ml-1 font-bold"
+        >
+          3
+        </div>
+      </div>
+      <div
+        class="absolute w-full z-[5] pointer-events-none"
+        style="top: 41.66666666666667%; transform: translateY(-50%);"
+      >
+        <div
+          class="w-full h-[2px] bg-fds-staged shadow-fds-staged-glow"
+        />
+      </div>
+    </div>
+  </div>
+  <div
+    class="absolute left-0 w-full z-10 transition-all duration-75 ease-linear"
+    style="top: 25%; transform: translateY(-50%);"
+  >
+    <div
+      class="w-full flex items-center justify-end"
+    >
+      <div
+        class="bg-fds-surface border px-1 py-0.5 shadow-lg flex items-center h-6 w-full -ml-1 relative transition-colors duration-300 border-fds-accent"
+      >
+        <div
+          class="w-0 h-0 border-y-[6px] border-y-transparent border-r-[8px] absolute -left-1 transition-colors duration-300 border-r-fds-accent"
+        />
+        <span
+          class="font-mono text-[10px] font-bold w-full text-center truncate transition-colors duration-300 text-fds-accent"
+        >
+          15
+        </span>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`VSITape > matches a snapshot at level flight 1`] = `
+<div
+  class="relative h-full w-12 bg-fds-inst/80 overflow-hidden border-l border-fds-inst-edge flex flex-col"
+>
+  <div
+    class="absolute top-0 w-full text-center text-fds-accent font-bold z-20 bg-fds-inst/90 text-xs py-1 border-b border-fds-inst-border"
+  >
+    VS
+  </div>
+  <div
+    class="absolute top-0 left-0 w-full h-full pt-8 pb-4"
+  >
+    <div
+      class="relative w-full h-full flex flex-col items-start justify-center"
+    >
+      <div
+        class="absolute w-full flex items-center"
+        style="top: 0%; transform: translateY(-50%);"
+      >
+        <div
+          class="bg-white h-0.5 w-3"
+        />
+        <div
+          class="text-fds-text font-mono text-xs ml-1 font-bold"
+        >
+          3
+        </div>
+      </div>
+      <div
+        class="absolute w-full flex items-center"
+        style="top: 16.66666666666667%; transform: translateY(-50%);"
+      >
+        <div
+          class="bg-white h-0.5 w-3"
+        />
+        <div
+          class="text-fds-text font-mono text-xs ml-1 font-bold"
+        >
+          2
+        </div>
+      </div>
+      <div
+        class="absolute w-full flex items-center"
+        style="top: 33.333333333333336%; transform: translateY(-50%);"
+      >
+        <div
+          class="bg-white h-0.5 w-3"
+        />
+        <div
+          class="text-fds-text font-mono text-xs ml-1 font-bold"
+        >
+          1
+        </div>
+      </div>
+      <div
+        class="absolute w-full flex items-center"
+        style="top: 41.66666666666667%; transform: translateY(-50%);"
+      >
+        <div
+          class="bg-white h-0.5 w-1.5"
+        />
+      </div>
+      <div
+        class="absolute w-full flex items-center"
+        style="top: 50%; transform: translateY(-50%);"
+      >
+        <div
+          class="bg-white h-0.5 w-3"
+        />
+        <div
+          class="text-fds-text font-mono text-xs ml-1 font-bold"
+        >
+          0
+        </div>
+      </div>
+      <div
+        class="absolute w-full flex items-center"
+        style="top: 58.33333333333333%; transform: translateY(-50%);"
+      >
+        <div
+          class="bg-white h-0.5 w-1.5"
+        />
+      </div>
+      <div
+        class="absolute w-full flex items-center"
+        style="top: 66.66666666666666%; transform: translateY(-50%);"
+      >
+        <div
+          class="bg-white h-0.5 w-3"
+        />
+        <div
+          class="text-fds-text font-mono text-xs ml-1 font-bold"
+        >
+          1
+        </div>
+      </div>
+      <div
+        class="absolute w-full flex items-center"
+        style="top: 83.33333333333333%; transform: translateY(-50%);"
+      >
+        <div
+          class="bg-white h-0.5 w-3"
+        />
+        <div
+          class="text-fds-text font-mono text-xs ml-1 font-bold"
+        >
+          2
+        </div>
+      </div>
+      <div
+        class="absolute w-full flex items-center"
+        style="top: 100%; transform: translateY(-50%);"
+      >
+        <div
+          class="bg-white h-0.5 w-3"
+        />
+        <div
+          class="text-fds-text font-mono text-xs ml-1 font-bold"
+        >
+          3
+        </div>
+      </div>
+    </div>
+  </div>
+  <div
+    class="absolute left-0 w-full z-10 transition-all duration-75 ease-linear"
+    style="top: 50%; transform: translateY(-50%);"
+  >
+    <div
+      class="w-full flex items-center justify-end"
+    >
+      <div
+        class="bg-fds-surface border px-1 py-0.5 shadow-lg flex items-center h-6 w-full -ml-1 relative transition-colors duration-300 border-fds-text"
+      >
+        <div
+          class="w-0 h-0 border-y-[6px] border-y-transparent border-r-[8px] absolute -left-1 transition-colors duration-300 border-r-white"
+        />
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`VerticalTape > matches a snapshot for an airspeed-style left tape 1`] = `
+<div
+  class="relative h-full w-24 bg-fds-inst/80 overflow-hidden border-fds-inst-edge flex flex-col border-r"
+>
+  <div
+    class="absolute top-0 w-full text-center text-fds-accent font-bold z-20 bg-fds-inst/90 text-sm py-1 border-b border-fds-inst-border"
+  >
+    IAS
+  </div>
+  <div
+    class="absolute top-1/2 left-0 w-full"
+    style="transform: translateY(0px);"
+  >
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 480px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-1 w-4"
+      />
+      <div
+        class="text-fds-text font-mono text-lg ml-2"
+      >
+        170
+      </div>
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 468px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 456px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 444px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 432px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 420px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-1 w-4"
+      />
+      <div
+        class="text-fds-text font-mono text-lg ml-2"
+      >
+        180
+      </div>
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 408px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 396px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 384px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 372px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 360px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-1 w-4"
+      />
+      <div
+        class="text-fds-text font-mono text-lg ml-2"
+      >
+        190
+      </div>
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 348px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 336px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 324px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 312px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 300px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-1 w-4"
+      />
+      <div
+        class="text-fds-text font-mono text-lg ml-2"
+      >
+        200
+      </div>
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 288px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 276px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 264px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 252px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 240px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-1 w-4"
+      />
+      <div
+        class="text-fds-text font-mono text-lg ml-2"
+      >
+        210
+      </div>
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 228px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 216px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 204px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 192px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 180px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-1 w-4"
+      />
+      <div
+        class="text-fds-text font-mono text-lg ml-2"
+      >
+        220
+      </div>
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 168px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 156px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 144px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 132px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 120px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-1 w-4"
+      />
+      <div
+        class="text-fds-text font-mono text-lg ml-2"
+      >
+        230
+      </div>
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 108px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 96px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 84px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 72px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 60px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-1 w-4"
+      />
+      <div
+        class="text-fds-text font-mono text-lg ml-2"
+      >
+        240
+      </div>
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 48px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 36px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 24px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 12px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 0px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-1 w-4"
+      />
+      <div
+        class="text-fds-text font-mono text-lg ml-2"
+      >
+        250
+      </div>
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -12px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -24px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -36px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -48px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -60px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-1 w-4"
+      />
+      <div
+        class="text-fds-text font-mono text-lg ml-2"
+      >
+        260
+      </div>
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -72px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -84px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -96px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -108px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -120px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-1 w-4"
+      />
+      <div
+        class="text-fds-text font-mono text-lg ml-2"
+      >
+        270
+      </div>
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -132px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -144px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -156px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -168px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -180px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-1 w-4"
+      />
+      <div
+        class="text-fds-text font-mono text-lg ml-2"
+      >
+        280
+      </div>
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -192px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -204px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -216px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -228px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -240px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-1 w-4"
+      />
+      <div
+        class="text-fds-text font-mono text-lg ml-2"
+      >
+        290
+      </div>
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -252px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -264px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -276px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -288px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -300px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-1 w-4"
+      />
+      <div
+        class="text-fds-text font-mono text-lg ml-2"
+      >
+        300
+      </div>
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -312px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -324px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -336px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -348px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -360px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-1 w-4"
+      />
+      <div
+        class="text-fds-text font-mono text-lg ml-2"
+      >
+        310
+      </div>
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -372px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -384px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -396px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -408px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -420px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-1 w-4"
+      />
+      <div
+        class="text-fds-text font-mono text-lg ml-2"
+      >
+        320
+      </div>
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -432px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -444px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -456px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -468px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -480px; transform: translateY(-50%); flex-direction: row;"
+    >
+      <div
+        class="bg-white h-1 w-4"
+      />
+      <div
+        class="text-fds-text font-mono text-lg ml-2"
+      >
+        330
+      </div>
+    </div>
+  </div>
+  <div
+    class="absolute top-1/2 left-0 w-full transform -translate-y-1/2 z-10 flex items-center justify-center pointer-events-none"
+  >
+    <div
+      class="bg-fds-surface border-2 w-full py-1.5 flex items-center justify-center shadow-lg relative transition-colors duration-300 border-fds-text"
+    >
+      <div
+        class="absolute top-1/2 transform -translate-y-1/2 w-0 h-0 border-y-[8px] border-y-transparent right-full border-r-[12px] border-r-fds-surface -mr-0.5"
+      />
+      <div
+        class="absolute top-1/2 transform -translate-y-1/2 w-0 h-0 border-y-[9px] border-y-transparent transition-colors duration-300 right-full border-r-[13px] border-r-white z-[-1]"
+      />
+      <span
+        class="font-mono text-xl font-bold transition-colors duration-300 text-fds-text"
+      >
+        250
+      </span>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`VerticalTape > matches a snapshot for an altitude-style right tape with staged value 1`] = `
+<div
+  class="relative h-full w-24 bg-fds-inst/80 overflow-hidden border-fds-inst-edge flex flex-col border-l"
+>
+  <div
+    class="absolute top-0 w-full text-center text-fds-accent font-bold z-20 bg-fds-inst/90 text-sm py-1 border-b border-fds-inst-border"
+  >
+    ALT
+  </div>
+  <div
+    class="absolute top-1/2 left-0 w-full"
+    style="transform: translateY(0px);"
+  >
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 480px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-1 w-4"
+      />
+      <div
+        class="text-fds-text font-mono text-lg mr-2"
+      >
+        9400
+      </div>
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 464px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 448px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 432px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 416px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 400px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-1 w-4"
+      />
+      <div
+        class="text-fds-text font-mono text-lg mr-2"
+      >
+        9500
+      </div>
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 384px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 368px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 352px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 336px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 320px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-1 w-4"
+      />
+      <div
+        class="text-fds-text font-mono text-lg mr-2"
+      >
+        9600
+      </div>
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 304px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 288px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 272px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 256px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 240px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-1 w-4"
+      />
+      <div
+        class="text-fds-text font-mono text-lg mr-2"
+      >
+        9700
+      </div>
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 224px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 208px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 192px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 176px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 160px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-1 w-4"
+      />
+      <div
+        class="text-fds-text font-mono text-lg mr-2"
+      >
+        9800
+      </div>
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 144px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 128px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 112px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 96px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 80px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-1 w-4"
+      />
+      <div
+        class="text-fds-text font-mono text-lg mr-2"
+      >
+        9900
+      </div>
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 64px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 48px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 32px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 16px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: 0px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-1 w-4"
+      />
+      <div
+        class="text-fds-text font-mono text-lg mr-2"
+      >
+        10000
+      </div>
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -16px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -32px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -48px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -64px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -80px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-1 w-4"
+      />
+      <div
+        class="text-fds-text font-mono text-lg mr-2"
+      >
+        10100
+      </div>
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -96px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -112px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -128px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -144px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -160px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-1 w-4"
+      />
+      <div
+        class="text-fds-text font-mono text-lg mr-2"
+      >
+        10200
+      </div>
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -176px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -192px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -208px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -224px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -240px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-1 w-4"
+      />
+      <div
+        class="text-fds-text font-mono text-lg mr-2"
+      >
+        10300
+      </div>
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -256px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -272px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -288px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -304px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -320px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-1 w-4"
+      />
+      <div
+        class="text-fds-text font-mono text-lg mr-2"
+      >
+        10400
+      </div>
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -336px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -352px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -368px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -384px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -400px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-1 w-4"
+      />
+      <div
+        class="text-fds-text font-mono text-lg mr-2"
+      >
+        10500
+      </div>
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -416px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -432px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -448px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -464px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-0.5 w-2"
+      />
+    </div>
+    <div
+      class="absolute w-full flex items-center"
+      style="top: -480px; transform: translateY(-50%); flex-direction: row-reverse;"
+    >
+      <div
+        class="bg-white h-1 w-4"
+      />
+      <div
+        class="text-fds-text font-mono text-lg mr-2"
+      >
+        10600
+      </div>
+    </div>
+    <div
+      class="absolute w-full z-[5] pointer-events-none"
+      style="top: -1200px; transform: translateY(-50%);"
+    >
+      <div
+        class="w-full h-[2px] bg-fds-staged shadow-fds-staged-glow"
+      />
+      <div
+        class="absolute left-1 top-1 font-mono text-[10px] font-bold text-fds-staged leading-none"
+      >
+        11500
+      </div>
+    </div>
+  </div>
+  <div
+    class="absolute top-1/2 left-0 w-full transform -translate-y-1/2 z-10 flex items-center justify-center pointer-events-none"
+  >
+    <div
+      class="bg-fds-surface border-2 w-full py-1.5 flex items-center justify-center shadow-lg relative transition-colors duration-300 border-fds-accent"
+    >
+      <div
+        class="absolute top-1/2 transform -translate-y-1/2 w-0 h-0 border-y-[8px] border-y-transparent left-full border-l-[12px] border-l-fds-surface -ml-0.5"
+      />
+      <div
+        class="absolute top-1/2 transform -translate-y-1/2 w-0 h-0 border-y-[9px] border-y-transparent transition-colors duration-300 left-full border-l-[13px] border-l-fds-accent z-[-1]"
+      />
+      <span
+        class="font-mono text-xl font-bold transition-colors duration-300 text-fds-accent"
+      >
+        10000
+      </span>
+    </div>
+  </div>
+</div>
+`;
