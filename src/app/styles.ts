@@ -21,10 +21,10 @@ export const splitFrame = (maxWidth = 'max-w-[1800px]') =>
 // +10% = 26.4rem). No per-modality override — keep the simulator uniform.
 // `side` places the panel left or right of the PFD (handedness, see
 // useControlPanelSide): on the left the divider + flex order flip.
-export const controlPanel = (width = 'md:w-[26.4rem]', side: 'left' | 'right' = 'right') =>
+export const controlPanel = (width = 'md:w-[26.4rem]', side: 'left' | 'right' = 'left') =>
   `w-full ${width} bg-fds-surface-card border-t md:border-t-0 ${side === 'left' ? 'order-1 md:border-r' : 'order-2 md:border-l'} border-fds-border flex flex-col h-[45vh] md:h-full z-10 shrink-0`;
 
-export const pfdViewport = (side: 'left' | 'right' = 'right') =>
+export const pfdViewport = (side: 'left' | 'right' = 'left') =>
   `flex-[2] h-full flex items-center justify-center bg-fds-surface relative ${side === 'left' ? 'order-2' : 'order-1'} overflow-hidden`;
 
 /**

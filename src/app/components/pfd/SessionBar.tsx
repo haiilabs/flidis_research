@@ -284,10 +284,10 @@ export const SessionBar: React.FC<SessionBarProps> = ({
               type="button"
               onClick={onControlPanelSideToggle}
               aria-label="toggle-control-panel-side"
-              title={`Control panel on the ${controlPanelSide ?? 'right'} — click to move it to the participant's data-entry hand`}
+              title={`Control panel on the ${controlPanelSide ?? 'left'} — click to move it to the participant's data-entry hand`}
               className={`${S.playbackBtn} text-fds-text-secondary hover:text-fds-text text-xs font-bold tabular-nums`}
             >
-              {`Panel: ${controlPanelSide === 'left' ? 'Left' : 'Right'}`}
+              {`Panel: ${controlPanelSide === 'right' ? 'Right' : 'Left'}`}
             </button>
           )}
           {!isRunning ? (
