@@ -67,6 +67,7 @@ function resetMocks() {
 
 afterEach(() => {
   cleanup();
+  vi.clearAllMocks();
   vi.restoreAllMocks();
   // Restore module-level mocks so the next test's beforeEach starts clean.
   resetMocks();

@@ -48,6 +48,18 @@ npm run dev
 
 5. **Open the app:** Go to `http://127.0.0.1:5173` in a Chromium-based browser (Chrome or Edge). Press `Ctrl + C` in the terminal to stop the server when finished.
 
+### What to Expect During Installation
+
+- **Normal warnings:** During `npm ci`, npm may print yellow `npm warn deprecated` lines (from upstream libraries used by eye tracking or testing) or occasional `npm audit` notices. As long as the command finishes with `added ... packages` and `[webgazer-assets] face_mesh assets ready in public/`, installation succeeded.
+- **Do not run `npm audit fix --force`:** This command forces breaking major-version upgrades or downgrades (for example, changing Vitest or WebGazer versions) and will break the test suite. If you ran it by mistake, restore the tested dependency files and reinstall:
+
+```bash
+git checkout -- package.json package-lock.json
+npm ci
+```
+
+- **Verify your setup (optional):** Run `npm test` inside `flidis_research` to confirm all tests pass before running a study.
+
 ---
 
 ## Key Capabilities
